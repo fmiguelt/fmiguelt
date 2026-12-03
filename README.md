@@ -3,6 +3,7 @@
 I'm a software engineer, currently working at 8x8 as Frontend. I've worked with NodeJS, Javascript/Typescript, React, C++, Docker
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fmiguelt/)
+[![Buy Me a Coffee](https://img.shields.io/badge/-Buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/fmiguelt)
 
 
 <!--

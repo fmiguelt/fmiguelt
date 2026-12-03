@@ -179,6 +179,7 @@ footer a {{ color: inherit; }}
       Rebuilt automatically from
       <a href="https://github.com/{USER}?tab=repositories">my repositories</a>
       &middot; {built:%d %b %Y, %H:%M} UTC
+      &middot; <a href="https://buymeacoffee.com/{USER}" target="_blank" rel="noopener noreferrer">&#9749; Buy me a coffee</a>
     </footer>
   </div>
 </body>
